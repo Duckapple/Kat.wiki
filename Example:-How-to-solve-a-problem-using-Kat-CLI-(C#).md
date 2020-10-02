@@ -6,7 +6,7 @@ Starting off, you find a problem on the [Kattis problems website](https://open.k
 
 For this example i have chosen [I've Been Everywhere, Man](https://open.kattis.com/problems/everywhere) and the `problemname` for this one is `everywhere`. This is the url name, which we will need for the commands.
 
-I have a folder on my computer called **Kattis** and this is where i want all my Kattis solves and problems to be located. Since this is a CLI (Command Line Interface), i will open a `cmd.exe` console.
+I have a folder on my computer called **Kattis** and this is where i want all my Kattis solves and problems to be located. Since this is a CLI (Command Line Interface), i will open a `cmd.exe` console in this location.
 
 If you have set up the Kat CLI properly, we can call the `kattis` commands in all folders. As we now have the location for our code and the problem we want to solve, we can start with `kattis get everywhere`. Depending on the language, this will run a number of different commands. 
 
